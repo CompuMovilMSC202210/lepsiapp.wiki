@@ -3,9 +3,11 @@ Aquí encontrará información asociada al proyecto de LepsiApp
 
 > # LepsiApp
 Nombre del proyecto: LepsiApp
+
 !https://livejaverianaedu.sharepoint.com/:i:/s/ComputacinMvil810/EVPCkmMeqSRJrv1cpV5WnBoB8figEOpBGIUpqETdpvzT_A?e=gQ30hd(Logo)!
- 
+_________________________________________________________________________________________________ 
 ## Equipo:
+
 Diana Rodríguez  
 William Rodríguez  
 Juan Sebastián Español 
@@ -13,8 +15,9 @@ Fredy Cuéllar
 Jeimy Carolina Gómez Matiz 
 
 
-________________________________________
+_________________________________________________________________________________________________
 ## Entregables:
+
 * ### Diagrama de casos de uso del proyecto
  
 * ### Diagrama de clases del Proyecto
