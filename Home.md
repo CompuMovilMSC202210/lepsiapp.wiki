@@ -10,8 +10,8 @@ ________________________________________________________________________________
 
 Diana Rodríguez  
 William Rodríguez  
-Juan Sebastián Español 
-Fredy Cuéllar 
+Juan Sebastián Español  
+Fredy Cuéllar  
 Jeimy Carolina Gómez Matiz 
 
 
