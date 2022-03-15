@@ -19,9 +19,11 @@ ________________________________________________________________________________
 ## Entregables:
 
 * ### Diagrama de casos de uso del proyecto
+
+[Casos_de_uso_LepsiApp] (https://livejaverianaedu.sharepoint.com/:b:/s/ComputacinMvil810/ESlWE7wmcD5JvuauqWHSTiEBLuEpPcc9wC7uEXRhYLYvhg?e=drHOsW)
  
 * ### Diagrama de clases del Proyecto
- 
+Acceder al documento completo de la aplicación donde se encuentra el Lean Canvas en el siguiente link: [Diagrama_Clases_LepsiApp] (https://livejaverianaedu.sharepoint.com/:b:/s/ComputacinMvil810/EQkfFo4mM39JiPD3nvnWOowBgAiX0cSvGsQpptnlbTqq6g?e=UUk0O7)
 * ### Lean Canvas:
  
 Además, puede acceder al documento completo de la aplicación donde se encuentra el Lean Canvas en el siguiente link: [Lean_Canvas_LepsiApp](https://livejaverianaedu.sharepoint.com/:w:/s/ComputacinMvil810/EXkaDiIuoFxNgZh3kZHGHhABFc0r4cZX0Y6ofMNMU8gJ-w?e=fjGh5Z)
