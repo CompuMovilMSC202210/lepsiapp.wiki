@@ -27,7 +27,7 @@ ________________________________________________________________________________
 Además, puede acceder al documento completo de la aplicación donde se encuentra el Lean Canvas en el siguiente link: [Lean_Canvas_LepsiApp](https://livejaverianaedu.sharepoint.com/:w:/s/ComputacinMvil810/EXkaDiIuoFxNgZh3kZHGHhABFc0r4cZX0Y6ofMNMU8gJ-w?e=fjGh5Z)
 
 * ### Prototipo de baja fidelidad:
-Para ver el prototipo de baja fidelidad ir al siguiente link: [LepsiApp_Figma](https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp)
+Para ver el prototipo de baja fidelidad ir al siguiente link: [LepsiApp_Figma](https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48)
 
 [Taller 2. Ejemplo_Perfil_Usuario_LepsiApp.pdf](https://github.com/CompuMovilMSC202210/lepsiapp/files/8236960/Taller.2.Ejemplo_Perfil_Usuario_LepsiApp.pdf)
 
