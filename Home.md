@@ -31,5 +31,6 @@ Para ver el prototipo de baja fidelidad ir al siguiente link: [LepsiApp_Figma](h
 
 [Taller 2. Ejemplo_Perfil_Usuario_LepsiApp.pdf](https://github.com/CompuMovilMSC202210/lepsiapp/files/8236960/Taller.2.Ejemplo_Perfil_Usuario_LepsiApp.pdf)
 
+* ### Prototipo de baja fidelidad:
 [Presentacion.Presentacion.pdf](https://github.com/CompuMovilMSC202210/lepsiapp/files/8236960/Taller.2.Ejemplo_Perfil_Usuario_LepsiApp.pdf)
 
