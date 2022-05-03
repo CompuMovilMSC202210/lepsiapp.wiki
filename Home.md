@@ -2,7 +2,7 @@ Bienvenidos a Lepsiapp wiki!
 Aquí encontrará información asociada al proyecto de LepsiApp
 <h1><font color="#A63F82">LepsiApp</font></h1>
 
-[![logo.png](https://i.postimg.cc/g0m5qDnJ/logo.png)](https://postimg.cc/187JyD0h)
+[![logo.png](https://github.com/dm-rodriguez/documentacion/blob/main/logo.png)](https://postimg.cc/187JyD0h)
 
 
 <h2><font color="#A63F82">Equipo</font></h2>
