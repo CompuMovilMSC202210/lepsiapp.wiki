@@ -5,17 +5,19 @@ Aquí encontrará información asociada al proyecto de LepsiApp
 [![logo.png](https://i.postimg.cc/g0m5qDnJ/logo.png)](https://postimg.cc/187JyD0h)
 
 
-<h2><font color="#A63F82">Equipo:</font></h2>
-  <p>Diana Rodríguez  
+<h2><font color="#A63F82">Equipo</font></h2>
+ <p>Diana Rodríguez  
  <p>William Rodríguez  
  <p>Juan Sebastián Español  
  <p>Fredy Cuéllar  
  <p> Jeimy Carolina Gómez Matiz 
 
 
-<h2><font color="#A63F82">Entregables:</font></h2>
+<h2><font color="#A63F82">Entregables</font></h2>
 <h3><font color="#A63F82">Diagrama de casos de uso del proyecto</font></h3>
-* ### Diagrama de casos de uso del proyecto
+
+
+[![Class-Diagram.png](https://i.postimg.cc/440xLKvZ/Class-Diagram.png)](https://postimg.cc/RqcmqZbb)
 
 [Casos_de_uso_LepsiApp] (https://livejaverianaedu.sharepoint.com/:b:/s/ComputacinMvil810/ESlWE7wmcD5JvuauqWHSTiEBLuEpPcc9wC7uEXRhYLYvhg?e=drHOsW)
  
