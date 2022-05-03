@@ -2,6 +2,7 @@ Bienvenidos a lepsiapp wiki!
 Aquí encontrará información asociada al proyecto de LepsiApp
 
 > # LepsiApp
+![Logo](https://livejaverianaedu.sharepoint.com/:i:/s/ComputacinMvil810/EVPCkmMeqSRJrv1cpV5WnBoB8figEOpBGIUpqETdpvzT_A?e=gQ30hd(Logo))
 Nombre del proyecto: LepsiApp
 ![Logo](https://livejaverianaedu.sharepoint.com/:i:/s/ComputacinMvil810/EVPCkmMeqSRJrv1cpV5WnBoB8figEOpBGIUpqETdpvzT_A?e=gQ30hd(Logo))
 
