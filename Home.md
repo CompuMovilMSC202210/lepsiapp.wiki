@@ -30,7 +30,6 @@ href="https://github.com/dm-rodriguez/documentacion/blob/17b3dc0e8fafb19bbfe424a
 <h3><font color="#A63F82">5. Prototipo de baja fidelidad</font></h3>
 Para ver el prototipo de baja fidelidad ir al siguiente enlace de la paginad de Figma: 
 
-<a href="url"><img src="https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48" align="left" height="48" width="48" ></a>
 [Ir a Figma](https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48)
 
 
