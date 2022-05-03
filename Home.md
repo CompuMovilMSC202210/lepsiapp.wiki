@@ -2,7 +2,9 @@ Bienvenidos a Lepsiapp wiki!
 Aquí encontrará información asociada al proyecto de LepsiApp
 <h1><font color="#A63F82">LepsiApp</font></h1>
 
-![logo.png](https://github.com/dm-rodriguez/documentacion/blob/main/logo.png)
+<p align="center">
+  <img src="https://github.com/dm-rodriguez/documentacion/blob/main/logo.png">
+</p>
 
 Con este proyecto se busca apoyar a las personas que tienen una condición medica como la Epilepsia para poder ser monitoriados y ayudaos en caso de emergencia o ser necesario sin perder la autonomía que una persona puede tener; la aplicación les permitirá avisar cuando presenten un episodio a una de las 3 personas registradas en la aplicación o el sensor del celular notificara movimientos bruscos, también permitirá tener un chat con sus contactos de emergencia y un histograma de los episodios presentados.
 
