@@ -1,22 +1,20 @@
-Bienvenidos a lepsiapp wiki!
+Bienvenidos a Lepsiapp wiki!
 Aquí encontrará información asociada al proyecto de LepsiApp
+<h1><font color="#A63F82">LepsiApp</font></h1>
 
-> # LepsiApp
-          [![logo.png](https://i.postimg.cc/g0m5qDnJ/logo.png)](https://postimg.cc/187JyD0h)
-
-_________________________________________________________________________________________________ 
-## Equipo:
-
-Diana Rodríguez  
-William Rodríguez  
-Juan Sebastián Español  
-Fredy Cuéllar  
-Jeimy Carolina Gómez Matiz 
+[![logo.png](https://i.postimg.cc/g0m5qDnJ/logo.png)](https://postimg.cc/187JyD0h)
 
 
-_________________________________________________________________________________________________
-## Entregables:
+<h2><font color="#A63F82">Equipo:</font></h2>
+  <p>Diana Rodríguez  
+ <p>William Rodríguez  
+ <p>Juan Sebastián Español  
+ <p>Fredy Cuéllar  
+ <p> Jeimy Carolina Gómez Matiz 
 
+
+<h2><font color="#A63F82">Entregables:</font></h2>
+<h3><font color="#A63F82">Diagrama de casos de uso del proyecto</font></h3>
 * ### Diagrama de casos de uso del proyecto
 
 [Casos_de_uso_LepsiApp] (https://livejaverianaedu.sharepoint.com/:b:/s/ComputacinMvil810/ESlWE7wmcD5JvuauqWHSTiEBLuEpPcc9wC7uEXRhYLYvhg?e=drHOsW)
