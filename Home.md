@@ -24,12 +24,13 @@ Acceder al documento completo de la aplicación donde se encuentra el Lean Canva
 [Class diagram.png](https://github.com/dm-rodriguez/documentacion/blob/17b3dc0e8fafb19bbfe424ad3edee244b75a85d4/Class%20diagram.png)
 
 <h3><font color="#A63F82">4. Diagrama de clases del Proyecto</font></h3>
-[Class diagramuml.pdf](https://github.com/dm-rodriguez/documentacion/blob/17b3dc0e8fafb19bbfe424ad3edee244b75a85d4/Class%20diagramuml.pdf)
+(Class diagramuml.pdf)[[https://github.com/dm-rodriguez/documentacion/blob/17b3dc0e8fafb19bbfe424ad3edee244b75a85d4/Class%20diagramuml.pdf]]
+href="https://github.com/dm-rodriguez/documentacion/blob/17b3dc0e8fafb19bbfe424ad3edee244b75a85d4/Class%20diagramuml.pdf" title="creación_de_casos_por_usuario_en_aranda.pdf">creación_de_casos_por_usuario_en_aranda.pdf</a>
 
+<h3><font color="#A63F82">5. Prototipo de baja fidelidad</font></h3>
+Para ver el prototipo de baja fidelidad ir al siguiente enlace de la paginad de Figma: 
+[Ir a Figma](https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48)
 
-<h3><font color="#A63F82">Prototipo de baja fidelidad</font></h3>
-Para ver el prototipo de baja fidelidad ir al siguiente link: [[https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48]]
-Para ver el prototipo de baja fidelidad ir al siguiente link: [[Diseño de Mo]] (https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48)
 
 
 
