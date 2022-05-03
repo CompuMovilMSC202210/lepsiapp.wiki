@@ -6,11 +6,11 @@ Aquí encontrará información asociada al proyecto de LepsiApp
 
 
 <h2><font color="#A63F82">Equipo</font></h2>
- <p>*Diana Rodríguez  
- <p>*William Rodríguez  
- <p>*Juan Sebastián Español  
- <p>*Fredy Cuéllar  
- <p> *Jeimy Carolina Gómez Matiz 
+      <p>-Diana Rodríguez  
+      <p>-William Rodríguez  
+      <p>-Juan Sebastián Español  
+      <p>-Fredy Cuéllar  
+      <p>-Jeimy Carolina Gómez Matiz 
 
 <h2><font color="#A63F82">Entregables</font></h2>
 
@@ -35,7 +35,5 @@ Acceder al documento completo de la aplicación donde se encuentra el Lean Canva
 Para ver el prototipo de baja fidelidad ir al siguiente enlace de la pagina de: 
 
 [Ir a Figma](https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48)
-
-
 
 
