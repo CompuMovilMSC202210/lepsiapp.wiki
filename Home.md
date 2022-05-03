@@ -7,10 +7,10 @@ Aquí encontrará información asociada al proyecto de LepsiApp
 Con este proyecto se busca apoyar a las personas que tienen una condición medica como la Epilepsia para poder ser monitoriados y ayudaos en caso de emergencia o ser necesario sin perder la autonomía que una persona puede tener; la aplicación les permitirá avisar cuando presenten un episodio a una de las 3 personas registradas en la aplicación o el sensor del celular notificara movimientos bruscos, también permitirá tener un chat con sus contactos de emergencia y un histograma de los episodios presentados.
 
 <h2><font color="#A63F82">Equipo</font></h2>
-      <p>-Diana Rodríguez  
-      <p>-William Rodríguez  
+      <p>-Diana Marcela Rodriguez  
+      <p>-William Fernando Rodríguez  
       <p>-Juan Sebastián Español  
-      <p>-Fredy Cuéllar  
+      <p>-Fredy Alberto Cuellar  
       <p>-Jeimy Carolina Gómez Matiz 
 
 <h2><font color="#A63F82">Entregables</font></h2>
