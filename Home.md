@@ -15,7 +15,7 @@ Aquí encontrará información asociada al proyecto de LepsiApp
 <h2><font color="#A63F82">Entregables</font></h2>
 <h3><font color="#A63F82">Diagrama de casos de uso del proyecto</font></h3>
 
-[Class-Diagram.png](https://github.com/dm-rodriguez/documentacion)
+[Class-Diagram.png](https://github.com/dm-rodriguez/documentacion/blob/main/Class%20Diagram.pdf)
 
 [Casos_de_uso_LepsiApp] (https://livejaverianaedu.sharepoint.com/:b:/s/ComputacinMvil810/ESlWE7wmcD5JvuauqWHSTiEBLuEpPcc9wC7uEXRhYLYvhg?e=drHOsW)
  
