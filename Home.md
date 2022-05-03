@@ -26,8 +26,8 @@ Acceder al documento completo de la aplicación donde se encuentra el Lean Canva
 [Taller 2. Ejemplo_Perfil_Usuario_LepsiApp.pdf](https://github.com/CompuMovilMSC202210/lepsiapp/files/8236960/Taller.2.Ejemplo_Perfil_Usuario_LepsiApp.pdf)
 
 <h3><font color="#A63F82">Prototipo de baja fidelidad</font></h3>
-Para ver el prototipo de baja fidelidad ir al siguiente link: <a href=(https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48)</a>
+Para ver el prototipo de baja fidelidad ir al siguiente link: https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48
 
-
+href="github.com/CompuMovilMSC202210/lepsiapp/files/8236960/Taller.2.Ejemplo_Perfil_Usuario_LepsiApp.pdf" title="creación_de_casos_por_usuario_en_aranda.pdf">creación_de_casos_por_usuario_en_aranda.pdf</a>
 
 
