@@ -28,8 +28,8 @@ Acceder al documento completo de la aplicación donde se encuentra el Lean Canva
 
 
 <h3><font color="#A63F82">Prototipo de baja fidelidad</font></h3>
-Para ver el prototipo de baja fidelidad ir al siguiente link: [Diseño y Mockups] [https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48]
-
+Para ver el prototipo de baja fidelidad ir al siguiente link: [[https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48]]
+Para ver el prototipo de baja fidelidad ir al siguiente link: [[Diseño de Mo]] (https://www.figma.com/file/GIFhbHazNCO4Yu6av2tkg9/LepsiApp?node-id=209%3A48)
 
 
 
