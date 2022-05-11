@@ -35,7 +35,7 @@ En el siguiente archivo se describe de maneara detallada el análisis de uso tan
 <h3><font color="#A63F82">4. Diagrama de clases del Proyecto</font></h3>
 Se describen los métodos de cada uno de los eventos que se presentan en el proyecto:
 
-[Ver el Diagrama de clases](https://github.com/dm-rodriguez/documentacion/blob/17b3dc0e8fafb19bbfe424ad3edee244b75a85d4/Class%20diagramuml.pdf)
+[Ver el Diagrama de clases](https://github.com/dm-rodriguez/documentacion/blob/fd0e1043fdd8426a58051fc9a7e2a97859f80b73/Class%20diagram%20-%20Clase%20UML.pdf)
 
 <h3><font color="#A63F82">5. Prototipo de baja fidelidad</font></h3>
 Para ver el prototipo de baja fidelidad en el cual se realizó el diseño y se crearon los mockups se debe ir al siguiente enlace de la pagina de: 
